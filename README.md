@@ -32,3 +32,7 @@ skill tells you and can walk you through it: send `/team-transfer --setup`.
 
 Gold St Solutions helps professional services firms set up Claude so the whole team gets
 consistent results. Book a free AI audit at [goldstsolutions.com](https://goldstsolutions.com/).
+
+## License
+
+MIT — see [LICENSE](LICENSE).
