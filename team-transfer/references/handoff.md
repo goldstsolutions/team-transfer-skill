@@ -1,0 +1,99 @@
+# Handoff
+
+Loaded at Step 6.
+
+## 1. Write START-HERE.md
+
+Save the setup guide below into `team-transfer/START-HERE.md`, with the bracketed parts filled from what was collected. Leave out any numbered section with nothing in it, and renumber. The user never pastes this; the paste-in line in part 2 points the Team account's Claude to it.
+
+```
+I'm moving from a personal Claude account to this Team account. This zip holds
+what won't move over on its own. Please set it up here.
+
+Rules: copy everything exactly as it is in the zip. Don't edit any skill, task
+instructions or artifact. Before you create anything, show me the list and wait for my
+OK. If something can't be done here, tell me and move on.
+
+1. Connect my apps first. These were all connected in my old account:
+   [every app in connectors.md, one line each: name, what uses it if anything]
+   Take them one at a time. For each: tell me to open Customize, Connectors, find it,
+   click Connect and sign in. Wait for me to say done, then check you can see its
+   tools in this chat. If you can't, tell me what to try, and move on to the next one
+   if it still won't connect.
+   [If any custom connectors:]
+   These were added by address: [name, sign-in type, address or "address not read"].
+   [Owner:] Add each one before connecting it: Organization settings, Connectors, Add,
+   Custom, Web. Enter the name and address, choose the same sign-in type, then Add.
+   [Not owner:] Only a Team owner can add these. Write me a short note to send my
+   owner with each one's name, address and sign-in type. Connect each once they've
+   added it.
+   For an address marked "not read", tell me where to find it in my old account:
+   Customize, Connectors, Your connectors, the three dots next to it, Edit. Copy the
+   address and close without saving. One that signs in with a key needs that key
+   again, from the app it connects to.
+   When we've been through them all, list which are connected and which aren't.
+
+2. My skills. Give me skills/[plugin-name].zip as a download, then tell me to go to
+   Customize, Plugins, Add, Upload plugin, and drop it in. When I say done, check these
+   skills show up: [skill names].
+
+3. Team skills. Don't install skills/team-skills-for-review.zip. My consultant will
+   review it first. Just confirm it's there and list the skills in it.
+
+4. Scheduled tasks. From scheduled-tasks/tasks.json (a task that was off is created off):
+   - "cowork" and "cloud": recreate each with the same name, instructions word for
+     word, frequency, approval mode and model. If you can't create them from here,
+     show me each one to add under Scheduled, Set up manually.
+   - "cowork" and "this-computer": these need a folder on my computer. Show me each
+     one's name, frequency, instructions and folder so I can set it up in the Claude
+     desktop app with that folder.
+   - "claude-code": these live at claude.ai/code/routines. Show me each one's name,
+     instructions, trigger, repositories and model, then tell me to open that page,
+     choose New task, then Create with Claude, and paste it in.
+
+5. Artifacts. Publish each file in artifacts/ as an artifact in this account, keeping its
+   title.
+
+6. Memory. Save each line of memory.md to your memory of me.
+
+7. Then give me a short list of what's set up here, any app that still isn't
+   connected, and what's still mine to do from by-hand.md.
+```
+
+## 2. Zip and hand over
+
+Zip the whole `team-transfer` folder as `team-transfer.zip`. It's the only download.
+
+Then send one closing message, in this order: the zip as a download, the paste-in line in its own code block so it copies in one click, then the checklist below, filled in. Leave out any checklist line that doesn't apply.
+
+> **Your Team transfer is ready.** Download team-transfer.zip above.
+>
+> **Your paste-in line.** Copy it now. In your Team account you'll upload the zip and paste this with it:
+>
+> ```
+> I'm moving to this Team account. Set up the attached team-transfer.zip by following its START-HERE.md. Copy everything exactly, and show me each list and wait for my OK before you create anything.
+> ```
+>
+> [the checklist]
+
+## 3. Checklist
+
+> Your Team transfer is packed: [n] of your skills, [n] team skills for review, [n] scheduled tasks, [n] artifacts[, and your memory]. Nothing in this account changed.
+>
+> **Before you switch**
+> 1. **Download** team-transfer.zip above.
+> 2. **Save anything else you need** from this account: your Claude Docs and Sheets ([names]), entries saved in your artifacts, and files your scheduled tasks made.
+> 3. **Back up this account.** Settings, Privacy, Export data. Keep the file; it's your safety net.
+>
+> **In your Team account**
+> 4. **Start a new chat**, upload team-transfer.zip, paste the line above, and follow along.
+> 5. **Connect each app** when it walks you through them: [app names].
+> 6. **Set up by hand**: [plugins, computer-only tasks, projects from by-hand.md].
+> 7. **Test it**: run one of your skills, run one scheduled task now, open one artifact.
+>
+> **Last, once it all works**
+> 8. [Same email] In the Team account, go to Settings, Account, Close your personal account. Choose to bring your data, then Move now. Your chats, projects and memory move over, and this account closes for good. This can't be undone, and you can't export from this account afterwards.
+>    [Different email] Your chats and projects can't move to an account with a different email. Copy the projects you need by hand first, then cancel this plan when you're ready.
+> 9. [Paid through Apple] Cancel this plan in your Apple ID settings. Apple keeps charging otherwise.
+>
+> Your team skills ([names]) are packed but not installed. Your consultant will review and clean them up, then they can be shared with the whole team.
