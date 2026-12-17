@@ -10,11 +10,13 @@ Only when the Team account uses the **same email** as this one. Use this table t
 |---|---|
 | Chats, and artifacts in chats | Skills |
 | Artifacts in the Artifacts tab (as private copies, new links) | Scheduled tasks |
-| Projects, with instructions and files | Connected apps and custom connectors |
-| Uploaded files | Claude Docs, Claude Sheets, and artifacts that store data |
-| Memory, unless the Team account has memory turned off | Published artifacts and public share links |
-| Your instructions for Claude | Projects on the new projects beta, and their chats |
-|  | Files made by cloud Cowork tasks |
+| Projects, with instructions, files and sync setups (folders on your computer need linking again) | Connected apps and custom connectors |
+| Uploaded files | Claude Sheets, and artifacts that store data |
+| Claude Docs (without comments or version history) | Published artifacts and public share links |
+| Memory, unless the Team account has memory turned off | Some projects: very large ones, ones that change during the move, and ones that used a browser, a task list, or a bank or health connection |
+| Your instructions for Claude | Inside projects that do move: their scheduled tasks, connectors, and files over 11 MB |
+| Claude Code memory and personal settings | Files made by cloud Claude tasks |
+| Claude Design systems and projects (from Aug 14, 2026 on) |  |
 
 Different email: nothing moves on its own.
 
@@ -40,9 +42,9 @@ Different email: nothing moves on its own.
 
 > **Your scheduled tasks.** These don't move on their own, so I'll pack them to be set up again:
 >
-> In Cowork: [numbered list: name, how often, on or off; mark "(needs your computer on)" for any with a folder]
+> In the Claude app: [numbered list: name, how often, on or off; mark "(needs your computer on)" for any with a folder]
 > In Claude Code: [numbered list: name, trigger, on or off]
-> [For a kind no tool could list: "I can't see your [Cowork / Claude Code] scheduled tasks from here. Open [Scheduled in the left sidebar / claude.ai/code/routines] and paste each task's name, schedule and instructions here, or reply 'none'."]
+> [For a kind no tool could list: "I can't see your [Claude app / Claude Code] scheduled tasks from here. Open [Scheduled in the left sidebar / claude.ai/code/routines] and paste each task's name, schedule and instructions here, or reply 'none'."]
 > [For any task with no full instructions: "Please open [task] and paste its instructions here."]
 > Keep all of them, or tell me the numbers to leave out.
 
@@ -53,7 +55,7 @@ Same email:
 > [numbered list: title, and why: "saves entries" or "public link"]
 > Heads up: I can copy the page, but not the entries saved in it. Download those from the artifact first if you need them.
 > Keep all of them, or tell me the numbers to leave out.
-> [If any Claude Docs or Sheets: "Your Claude Docs and Sheets ([names]) don't move either. Open each one and download it before you switch; I'll add this to your checklist."]
+> [If any Claude Sheets: "Your Claude Sheets ([names]) don't move either. Open each one and download it before you switch; I'll add this to your checklist. Your Claude Docs do move, but without their comments or version history."]
 
 None that won't move: skip this part, and say in Part 6 that all [n] artifacts move on their own.
 
@@ -76,7 +78,7 @@ Different email:
 > - Apps to connect again in the Team account: [every connector, with what uses each]
 > - [Any custom connector: "[names] were added by address, so they need adding again. [Owner: "You'll add them in the Team account; the prompt walks you through it."] [Not owner: "Only a Team owner can add these, so the prompt tells you what to send them."]"]
 > - [Different email: "Projects to copy by hand (instructions and files): [names]. Chats can't be moved."]
-> - [Same email, any beta projects: "These projects are on the new projects beta and won't move: [names]. Copy their instructions and files by hand."]
+> - [Same email, any flagged projects: "These projects may not move in full: [names, and why]. Copy their instructions and files by hand to be safe."]
 > I'll put this list in your checklist. Anything to add?
 
 ## Package name

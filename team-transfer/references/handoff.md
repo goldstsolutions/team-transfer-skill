@@ -82,7 +82,7 @@ Then send one closing message, in this order: the zip as a download, the paste-i
 >
 > **Before you switch**
 > 1. **Download** team-transfer.zip above.
-> 2. **Save anything else you need** from this account: your Claude Docs and Sheets ([names]), entries saved in your artifacts, and files your scheduled tasks made.
+> 2. **Save anything else you need** from this account: your Claude Sheets ([names]), entries saved in your artifacts, and files your scheduled tasks made.
 > 3. **Back up this account.** Settings, Privacy, Export data. Keep the file; it's your safety net.
 >
 > **In your Team account**
@@ -92,7 +92,7 @@ Then send one closing message, in this order: the zip as a download, the paste-i
 > 7. **Test it**: run one of your skills, run one scheduled task now, open one artifact.
 >
 > **Last, once it all works**
-> 8. [Same email] In the Team account, go to Settings, Account, Close your personal account. Choose to bring your data, then Move now. Your chats, projects and memory move over, and this account closes for good. This can't be undone, and you can't export from this account afterwards.
+> 8. [Same email] In the Team account, go to Settings, Account, Close your personal account. Choose Use your organization only, then Bring what you can, then Move now. Use the web or desktop app; the phone app can't start the move. Your chats, projects, Claude Docs and memory move over, and this account closes for good. This can't be undone, and you can't export from this account afterwards. If the move fails, try again or contact Anthropic support; don't choose Start fresh.
 >    [Different email] Your chats and projects can't move to an account with a different email. Copy the projects you need by hand first, then cancel this plan when you're ready.
 > 9. [Paid through Apple] Cancel this plan in your Apple ID settings. Apple keeps charging otherwise.
 >

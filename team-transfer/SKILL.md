@@ -1,6 +1,6 @@
 ---
 name: team-transfer
-description: Moves a personal Pro or Max Claude setup into a Team account. Interviews the user one topic at a time, then packages everything the account move won't carry into one bundle and one paste-in prompt. Trigger on "move my setup to the team account", "transfer to Claude Team", "migrate my Claude account", "package my skills for the team plan", or with --setup.
+description: Moves a personal Pro, Max or Ultra Claude setup into a Team account. Interviews the user one topic at a time, then packages everything the account move won't carry into one bundle and one paste-in prompt. Trigger on "move my setup to the team account", "transfer to Claude Team", "migrate my Claude account", "package my skills for the team plan", or with --setup.
 ---
 
 # Team Transfer

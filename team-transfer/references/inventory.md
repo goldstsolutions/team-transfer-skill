@@ -23,7 +23,7 @@ A Cowork task with a folder set runs only while the user's computer is on: mark 
 
 If a tool lists the user's artifacts, list each one's title and link. Then sort each one, so the interview only shows the ones that won't move:
 
-- **Won't move:** it saves entries (its read shows a data capability, such as `db`), it's shared by a public link, or it's a Claude Doc or Claude Sheet.
+- **Won't move:** it saves entries (its read shows a data capability, such as `db`), it's shared by a public link, or it's a Claude Sheet. Claude Docs move on their own.
 - **Moves on its own:** everything else.
 
 Take the sort from what the listing or a read of each artifact reports about its sharing and capabilities. Note only the title and those facts. Step 4 reads the page again for each one being packed. No tool lists them: leave artifacts to the interview.
@@ -38,4 +38,4 @@ Write out what you remember about this user and their work, and any standing ins
 
 ## Projects
 
-List each project you can see by name.
+List each project you can see by name. Flag any that may not move in full: very large, holds files over 11 MB, or used a browser, a task list, or a bank or health connection. Note why.

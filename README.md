@@ -1,7 +1,7 @@
 # Team Transfer — a free Claude skill
 
-Moving from a personal **Claude Pro or Max** plan to a **Claude Team** account? The account move
-brings your chats, projects and memory, but it leaves a lot behind: your skills, scheduled tasks,
+Moving from a personal **Claude Pro, Max or Ultra** plan to a **Claude Team** account? The account move
+brings your chats, projects, Claude Docs and memory, but it leaves a lot behind: your skills, scheduled tasks,
 connected apps, and some artifacts.
 
 This skill finds everything that won't move on its own, asks you what to keep, and packs it into
