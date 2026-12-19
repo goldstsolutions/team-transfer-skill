@@ -34,7 +34,7 @@ Assume the Team account isn't set up yet.
 >    - **Not sure yet?** I'll plan for a different email so nothing gets left behind.
 > 2. **Will you be the owner of the Team account** (the person who sets it up and pays for it)? Owners can share skills with the whole team.
 
-"Not sure": treat as a different email from here on.
+"Not sure" on the email: treat as a different email from here on. "Not sure" or no answer on the owner: treat as not the owner.
 
 ## Part 2: skills
 
@@ -44,7 +44,7 @@ Assume the Team account isn't set up yet.
 >
 > Skills don't move on their own, so I'll pack them. For each one, tell me:
 > - **Just for you**: I'll move it exactly as it is, for your use only.
-> - **For the whole team**: I'll pack it separately for your consultant to review and clean up before it's shared with everyone.
+> - **For the whole team**: I'll pack it separately, to upload for everyone in Organization settings.
 > - **Leave it**: I won't pack it.
 > For example: "1, 3 just me; 2 team; 4 leave."
 
@@ -53,8 +53,10 @@ Pack only the skills the user named as "just for you" or "for the whole team". N
 
 No reply on that: leave them out.
 
-Before going on, confirm the count back:
-> Got it: [n] skills just for you ([names]), [n] for the team ([names]). I'll leave out the other [n].
+A skill given two answers (such as "3 just me and team"), or a reply that picks nothing (such as "ok, next"): ask once which they mean. Don't guess.
+
+Before going on, confirm the count back and wait for the answer:
+> Got it: [n] skills just for you ([names]), [n] for the team ([names]). I'll leave out the other [n]. Right? Reply to change any.
 
 ## Part 3: scheduled tasks
 
@@ -64,7 +66,12 @@ Before going on, confirm the count back:
 > In Claude Code: [numbered list: name, trigger, on or off]
 > [For a kind no tool could list: "I can't see your [Claude app / Claude Code] scheduled tasks from here. Open [Scheduled in the left sidebar / claude.ai/code/routines] and paste each task's name, schedule and instructions here, or reply 'none'."]
 > [For any task with no full instructions: "Please open [task] and paste its instructions here."]
-> Keep all of them, or tell me the numbers to leave out.
+> Reply "keep all", or the numbers to **leave out**.
+
+A task whose instructions the user doesn't paste goes in by-hand.md, not tasks.json. Never create a task with missing instructions.
+
+An unclear reply (just numbers, with no "leave out" or "keep"): ask once which they mean. Then confirm back and wait:
+> Got it: keeping [n] tasks ([names]), leaving out [n] ([names]). Right?
 
 ## Part 4: artifacts
 
@@ -72,13 +79,15 @@ Same email:
 > **Your artifacts.** [n] of your artifacts move on their own. These [n] won't, because they save entries or are shared by a public link, so I'll pack a copy:
 > [numbered list: title, and why: "saves entries" or "public link"]
 > Heads up: I can copy the page, but not the entries saved in it. Download those from the artifact first if you need them.
-> Keep all of them, or tell me the numbers to leave out.
+> Reply "keep all", or the numbers to **leave out**.
 > [If any Claude Sheets: "Your Claude Sheets ([names]) don't move either. Open each one and download it before you switch; I'll add this to your checklist. Your Claude Docs do move, but without their comments or version history."]
+
+For either list: an unclear reply gets one question, then confirm back and wait: "Got it: keeping [n] ([names]), leaving out [n]. Right?"
 
 None that won't move: skip this part, and say at the start of the next message that all [n] artifacts move on their own.
 
 Different email, or none listed:
-> **Your artifacts.** [If listed: numbered list. "Keep all of them, or tell me the numbers to leave out."] [If not listed: "I can't see your artifacts from here. For each one you want, open it, use its chat button, ask 'export this as an HTML file', download it, then upload them all here. Or reply 'skip'."]
+> **Your artifacts.** [If listed: numbered list. "Reply 'keep all', or the numbers to **leave out**."] [If not listed: "I can't see your artifacts from here. For each one you want, open it, use its chat button, ask 'export this as an HTML file', download it, then upload them all here. Or reply 'skip'."]
 
 ## Part 5: memory and instructions
 
@@ -92,7 +101,7 @@ Different email:
 
 ## Part 6: apps
 
-Use the apps list from the inventory. Count only skills and tasks the user kept in Parts 2 and 3. Tell the user; don't ask which apps to bring.
+Use the apps list from the inventory. Count only skills, tasks and artifacts the user kept in Parts 2, 3 and 4. Tell the user; don't ask which apps to bring.
 
 > **Your apps.** These need you, not me:
 > - **Apps your skills and tasks need.** Connections don't move, so you'll connect these again in the Team account. Your skills won't work until you do:
@@ -102,6 +111,8 @@ Use the apps list from the inventory. Count only skills and tasks the user kept 
 > - [Not owner: "Your Team owner has to allow each app for the team first. The setup prompt tells you what to send them."]
 > - [Any custom connector: "[names] were added by address, so they need adding again. [Owner: "You'll add them in the Team account; the prompt walks you through it."] [Not owner: "Only a Team owner can add these, so the prompt tells you what to send them."]"]
 > I'll put these in your checklist. Any other apps you use?
+
+Add any apps the user names here to connectors.md as "added by you".
 
 ## Part 7: projects
 
@@ -119,4 +130,4 @@ Same email, nothing flagged: skip this part.
 
 ## Package name
 
-Don't ask. Use the user's business name in lowercase with hyphens, plus "-skills". Unknown: "my-skills".
+Don't ask. This is `<plugin-name>` in SKILL.md and `[plugin-name]` in handoff.md. Take the user's business name, lowercase it, turn spaces into hyphens and drop every character that isn't a letter, a digit or a hyphen (so "Smith & Co's" becomes "smith-cos"), then add "-skills". Unknown: "my-skills". The team package is always `team-skills`. Both zips go in `team-transfer/skills/`.

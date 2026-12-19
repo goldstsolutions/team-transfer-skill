@@ -11,6 +11,7 @@ zipping. Prints OK or FAIL lines; exit code 0 only when there is no FAIL.
 
 import hashlib
 import json
+import os
 import re
 import sys
 import zipfile
@@ -25,7 +26,7 @@ def sha(data: bytes) -> str:
 
 
 def skill_name(skill_md):
-    text = skill_md.read_text(encoding="utf-8", errors="replace")
+    text = skill_md.read_text(encoding="utf-8-sig", errors="replace")
     m = re.match(r"^---\s*\n(.*?)\n---", text, re.S)
     if not m:
         return None
@@ -36,9 +37,17 @@ def skill_name(skill_md):
 
 
 def files_in(folder: Path):
-    for p in sorted(folder.rglob("*")):
-        if p.is_file() and not any(part in SKIP for part in p.relative_to(folder).parts):
-            yield p
+    found = []
+    for root, dirs, files in os.walk(folder, followlinks=True):
+        dirs[:] = sorted(d for d in dirs if d not in SKIP)
+        for name in sorted(files):
+            if name not in SKIP:
+                found.append(Path(root) / name)
+    return found
+
+
+def symlinks_in(folder: Path):
+    return [p for p in folder.rglob("*") if p.is_symlink()]
 
 
 def main(argv):
@@ -51,7 +60,9 @@ def main(argv):
     if not NAME_RE.match(plugin):
         fails.append(f"plugin name '{plugin}' must be lowercase letters, digits and hyphens")
 
-    seen = {}
+    if not folders:
+        fails.append("no skill folders given")
+    seen, names = {}, {}
     for f in folders:
         md = f / "SKILL.md"
         if not f.is_dir():
@@ -63,9 +74,16 @@ def main(argv):
         name = skill_name(md)
         if not name:
             fails.append(f"{f}: SKILL.md has no name in its frontmatter")
+        elif name in names:
+            fails.append(f"two skills share the name '{name}': {names[name]} and {f}. Ask the user which to keep; don't rename either")
+        else:
+            names[name] = f
         if f.name in seen:
-            fails.append(f"two skills share the folder name '{f.name}': {seen[f.name]} and {f}")
+            fails.append(f"two skills share the folder name '{f.name}': {seen[f.name]} and {f}. Ask the user which to keep; don't rename either")
         seen[f.name] = f
+        for link in symlinks_in(f):
+            if not link.exists():
+                fails.append(f"{link}: a broken link, so its target can't be packed")
 
     if fails:
         for line in fails:
@@ -84,9 +102,18 @@ def main(argv):
         for f in folders:
             for p in files_in(f):
                 arc = f"skills/{f.name}/{p.relative_to(f).as_posix()}"
-                data = p.read_bytes()
+                try:
+                    data = p.read_bytes()
+                except OSError as e:
+                    fails.append(f"{p}: can't be read ({e.strerror})")
+                    continue
                 z.writestr(arc, data)
                 expected[arc] = sha(data)
+
+    if fails:
+        for line in fails:
+            print("FAIL", line)
+        return 1
 
     with zipfile.ZipFile(out) as z:
         names = set(z.namelist())

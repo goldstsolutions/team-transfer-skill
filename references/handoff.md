@@ -14,9 +14,10 @@ Rules: copy everything exactly as it is in the zip. Don't edit any skill, task
 instructions or artifact. Before you create anything, show me the list and wait for my
 OK. If something can't be done here, tell me and move on.
 
-1. Connect my apps first. My skills and tasks need these:
-   [each needed app in connectors.md, one line each: name, the skills and tasks that use it]
-   [If any not used by a skill or task:] These were connected too, but nothing here uses
+1. Connect my apps first. My skills, tasks and artifacts need these:
+   [each app in connectors.md marked "needed", "needed but not connected" or "added by
+   you", one line each: name, what uses it]
+   [If any marked "not used":] These were connected too, but nothing here uses
    them: [names]. Ask me if I want them; skip any I don't.
    Don't send me to the Plugins page. Bring up the Connect cards for me: search the
    connector directory for these apps and show me their cards in this chat, all in one
@@ -51,8 +52,12 @@ OK. If something can't be done here, tell me and move on.
    drop it in.
    When I say done, check these skills show up: [skill names].
 
-3. Team skills. Don't install skills/team-skills-for-review.zip. My consultant will
-   review it first. Just confirm it's there and list the skills in it.
+3. Team skills: [skill names]. Don't install skills/team-skills.zip yourself, and
+   don't add it under my own Plugins.
+   [Owner:] Give it to me as a download and tell me to upload it for the whole team in
+   Organization settings, Library, Plugins.
+   [Not owner:] Give it to me as a download, with a short note to send my Team owner
+   asking them to upload it in Organization settings, Library, Plugins.
 
 4. Scheduled tasks. From scheduled-tasks/tasks.json (a task that was off is created off):
    Create these yourself; don't hand them to me to set up. Your scheduling tool may
@@ -67,7 +72,8 @@ OK. If something can't be done here, tell me and move on.
    Only if no scheduling tool turns up at all, show me each one to add under
    Scheduled, Set up manually.
    - "claude-code": these live at claude.ai/code/routines. Show me each one's name,
-     instructions, trigger, repositories and model, then tell me to open that page,
+     instructions, trigger, repositories, cloud environment, connectors and model,
+     then tell me to open that page,
      choose New task, then Create with Claude, and paste it in.
 
 5. Artifacts. Publish each file in artifacts/ as an artifact in this account, keeping its
@@ -119,4 +125,4 @@ Then send one closing message, in this order: the zip as a download, the paste-i
 >    [Different email] Your chats and projects can't move to an account with a different email. Copy the projects and any chats you need by hand first, then cancel this plan when you're ready.
 > 9. [Paid through Apple] Cancel this plan in your Apple ID settings. Apple keeps charging otherwise.
 >
-> Your team skills ([names]) are packed but not installed. Your consultant will review and clean them up, then they can be shared with the whole team.
+> Your team skills ([names]) are packed but not installed. [Owner: "Upload team-skills.zip in Organization settings, Library, Plugins, so the whole team gets them."] [Not owner: "Send team-skills.zip to your Team owner to upload in Organization settings."]
