@@ -4,27 +4,37 @@ Loaded at Step 3. One part per message, in this order. Wait for each answer befo
 
 ## What the account move carries
 
-Only when the Team account uses the **same email** as this one. Use this table to tell the user what's automatic.
+Only when the Team account will use the **same email** as this one. Use this table to tell the user what's automatic.
 
 | Moves on its own | Doesn't move |
 |---|---|
-| Chats, and artifacts in chats | Skills |
+| Most chats, and artifacts in chats | Skills |
 | Artifacts in the Artifacts tab (as private copies, new links) | Scheduled tasks |
 | Projects, with instructions, files and sync setups (folders on your computer need linking again) | Connected apps and custom connectors |
 | Uploaded files | Claude Sheets, and artifacts that store data |
 | Claude Docs (without comments or version history) | Published artifacts and public share links |
-| Memory, unless the Team account has memory turned off | Some projects: very large ones, ones that change during the move, and ones that used a browser, a task list, or a bank or health connection |
-| Your instructions for Claude | Inside projects that do move: their scheduled tasks, connectors, and files over 11 MB |
-| Claude Code memory and personal settings | Files made by cloud Claude tasks |
-| Claude Design systems and projects (from Aug 14, 2026 on) |  |
+| Memory, unless the Team account has memory turned off | Some projects: very large ones, shared ones, ones with a bank or health connection, and ones that need verified devices |
+| Your instructions for Claude | Inside projects that do move: their tool activity, connectors, and files over 11 MB |
+| Personal settings (unless the Team account already has its own) | Files made by cloud Claude tasks |
+| Claude Design projects and systems already moved into Claude | Old Claude Design projects not yet moved into Claude |
+|  | Very large chats, and some newer chats (shown as "other chats"): these are deleted when the personal account closes |
+|  | Claude Code memory and cloud sessions |
+|  | Claude Duet chats, tasks and notes; Personal Finance (unlink banks first) |
 
 Different email: nothing moves on its own.
 
 ## Part 1: your Team account
 
+Assume the Team account isn't set up yet.
+
 > Before I pack anything, two quick questions about your Team account:
-> 1. Did you set it up with the same email as this account? Same email means your chats, projects and memory can move over on their own at the end. A different email means they stay here, and I'll pack what I can.
-> 2. Are you the owner of the Team account? Owners can share skills with the whole team.
+> 1. **Will your Team account use the same email as this personal account?**
+>    - **Same email:** your chats, projects and memory can move over on their own at the end.
+>    - **Different email** (for example, this account uses a personal Gmail and the Team account will use your work email): your chats and projects won't move. You'll set the projects up again yourself and start new chats. I'll pack your memory so it comes with you.
+>    - **Not sure yet?** I'll plan for a different email so nothing gets left behind.
+> 2. **Will you be the owner of the Team account** (the person who sets it up and pays for it)? Owners can share skills with the whole team.
+
+"Not sure": treat as a different email from here on.
 
 ## Part 2: skills
 
@@ -77,7 +87,7 @@ Different email:
 > **Last one.** These need you, not me:
 > - Apps to connect again in the Team account: [every connector, with what uses each]
 > - [Any custom connector: "[names] were added by address, so they need adding again. [Owner: "You'll add them in the Team account; the prompt walks you through it."] [Not owner: "Only a Team owner can add these, so the prompt tells you what to send them."]"]
-> - [Different email: "Projects to copy by hand (instructions and files): [names]. Chats can't be moved."]
+> - [Different email: "Projects to copy by hand (instructions and files): [names]. Chats can't be moved. Copy any you still need, like key answers or drafts, before you cancel this plan."]
 > - [Same email, any flagged projects: "These projects may not move in full: [names, and why]. Copy their instructions and files by hand to be safe."]
 > I'll put this list in your checklist. Anything to add?
 

@@ -16,25 +16,25 @@ OK. If something can't be done here, tell me and move on.
 
 1. Connect my apps first. These were all connected in my old account:
    [every app in connectors.md, one line each: name, what uses it if anything]
-   Take them one at a time. For each: tell me to open Customize, Connectors, find it,
-   click Connect and sign in. Wait for me to say done, then check you can see its
+   Take them one at a time. For each: tell me to open Plugins in the left sidebar,
+   search for it, open it, click Connect and sign in. Wait for me to say done, then check you can see its
    tools in this chat. If you can't, tell me what to try, and move on to the next one
    if it still won't connect.
    [If any custom connectors:]
    These were added by address: [name, sign-in type, address or "address not read"].
-   [Owner:] Add each one before connecting it: Organization settings, Connectors, Add,
-   Custom, Web. Enter the name and address, choose the same sign-in type, then Add.
+   [Owner:] Add each one before connecting it: Plugins, Add, Add custom connector.
+   Enter the name and address, choose the same sign-in type, then Add.
    [Not owner:] Only a Team owner can add these. Write me a short note to send my
    owner with each one's name, address and sign-in type. Connect each once they've
    added it.
    For an address marked "not read", tell me where to find it in my old account:
-   Customize, Connectors, Your connectors, the three dots next to it, Edit. Copy the
+   Plugins, Your plugins, Show all, Connectors filter, the three dots next to it. Copy the
    address and close without saving. One that signs in with a key needs that key
    again, from the app it connects to.
    When we've been through them all, list which are connected and which aren't.
 
 2. My skills. Give me skills/[plugin-name].zip as a download, then tell me to go to
-   Customize, Plugins, Add, Upload plugin, and drop it in. When I say done, check these
+   Plugins in the left sidebar, Add, Upload plugin, and drop it in. When I say done, check these
    skills show up: [skill names].
 
 3. Team skills. Don't install skills/team-skills-for-review.zip. My consultant will
@@ -83,6 +83,10 @@ Then send one closing message, in this order: the zip as a download, the paste-i
 > **Before you switch**
 > 1. **Download** team-transfer.zip above.
 > 2. **Save anything else you need** from this account: your Claude Sheets ([names]), entries saved in your artifacts, and files your scheduled tasks made.
+>    [Same email] Very large chats and some newer ones (listed as "other chats" on the last screen) don't move and are deleted. Copy anything you need from them.
+>    [Any old Claude Design projects] Move your old Claude Design projects into Claude first (Artifacts page, "Move to Claude"). Ones you don't move are left behind.
+>    [Uses Personal Finance] Unlink your banks. Personal Finance isn't on Team plans.
+>    [Uses Claude Duet] Save any Claude Duet notes you need. They don't move.
 > 3. **Back up this account.** Settings, Privacy, Export data. Keep the file; it's your safety net.
 >
 > **In your Team account**
@@ -92,8 +96,8 @@ Then send one closing message, in this order: the zip as a download, the paste-i
 > 7. **Test it**: run one of your skills, run one scheduled task now, open one artifact.
 >
 > **Last, once it all works**
-> 8. [Same email] In the Team account, go to Settings, Account, Close your personal account. Choose Use your organization only, then Bring what you can, then Move now. Use the web or desktop app; the phone app can't start the move. Your chats, projects, Claude Docs and memory move over, and this account closes for good. This can't be undone, and you can't export from this account afterwards. If the move fails, try again or contact Anthropic support; don't choose Start fresh.
->    [Different email] Your chats and projects can't move to an account with a different email. Copy the projects you need by hand first, then cancel this plan when you're ready.
+> 8. [Same email] In the Team account, go to Settings, Account, Close your personal account (if you pay through Apple, look for Move to [your team]). Choose Bring what you can, check the last screen for what will and won't move, then click Move now. Use the web or desktop app; the phone app can't start the move. You'll be signed out everywhere; sign back in with the same email. Your chats, projects, Claude Docs and memory move over, and this account closes for good. This can't be undone, and you can't export from this account afterwards. If the move fails, try again or contact Anthropic support; don't choose Start fresh.
+>    [Different email] Your chats and projects can't move to an account with a different email. Copy the projects and any chats you need by hand first, then cancel this plan when you're ready.
 > 9. [Paid through Apple] Cancel this plan in your Apple ID settings. Apple keeps charging otherwise.
 >
 > Your team skills ([names]) are packed but not installed. Your consultant will review and clean them up, then they can be shared with the whole team.

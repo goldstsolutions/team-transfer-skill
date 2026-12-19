@@ -38,4 +38,4 @@ Write out what you remember about this user and their work, and any standing ins
 
 ## Projects
 
-List each project you can see by name. Flag any that may not move in full: very large, holds files over 11 MB, or used a browser, a task list, or a bank or health connection. Note why.
+List each project you can see by name. Flag any that may not move in full: very large, shared, holds files over 11 MB, has a bank or health connection, or needs verified devices. Note why.

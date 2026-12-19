@@ -1,7 +1,7 @@
 # Team Transfer — a free Claude skill
 
-Moving from a personal **Claude Pro, Max or Ultra** plan to a **Claude Team** account? The account move
-brings your chats, projects, Claude Docs and memory, but it leaves a lot behind: your skills, scheduled tasks,
+Moving from a personal **Claude Pro, Max or Ultra** plan to a **Claude Team** account? If both use the
+same email, the account move brings your chats, projects, Claude Docs and memory, but it leaves a lot behind: your skills, scheduled tasks,
 connected apps, and some artifacts.
 
 This skill finds everything that won't move on its own, asks you what to keep, and packs it into
@@ -12,8 +12,8 @@ personal account is changed.
 
 1. **Download** it: click the green **Code** button above, then **Download ZIP**. (Or grab
    [`team-transfer.skill`](https://github.com/goldstsolutions/team-transfer-skill/raw/main/team-transfer.skill) — either works.)
-2. In your **personal** Claude account, open **Customize → Skills**, click **+**, choose
-   **Upload a skill**, and drop the file in. No need to unzip it.
+2. In your **personal** Claude account, open **Plugins** in the left sidebar, click **Add**, choose
+   **Upload plugin**, and drop the file in. No need to unzip it.
 3. Start a new chat and say: **"move my setup to the team account"**.
 4. Answer its questions one at a time. At the end you get `team-transfer.zip` and a line to paste
    into your Team account, plus a checklist for the switch.
