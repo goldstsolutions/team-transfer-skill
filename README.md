@@ -10,9 +10,10 @@ personal account is changed.
 
 ## How to use it
 
-1. **Download** [`team-transfer.skill`](https://github.com/goldstsolutions/team-transfer-skill/raw/main/team-transfer.skill).
+1. **Download** it: click the green **Code** button above, then **Download ZIP**. (Or grab
+   [`team-transfer.skill`](https://github.com/goldstsolutions/team-transfer-skill/raw/main/team-transfer.skill) — either works.)
 2. In your **personal** Claude account, open **Customize → Skills**, click **+**, choose
-   **Upload a skill**, and drop the file in.
+   **Upload a skill**, and drop the file in. No need to unzip it.
 3. Start a new chat and say: **"move my setup to the team account"**.
 4. Answer its questions one at a time. At the end you get `team-transfer.zip` and a line to paste
    into your Team account, plus a checklist for the switch.
@@ -24,9 +25,9 @@ skill tells you and can walk you through it: send `/team-transfer --setup`.
 
 | File | What it does |
 |---|---|
-| `team-transfer/SKILL.md` | The workflow: setup check → inventory → interview → collect → package → hand over |
-| `team-transfer/references/` | The step-by-step instructions Claude loads at each stage |
-| `team-transfer/scripts/package_plugin.py` | Packs your skills, unchanged, into a plugin zip for the Team account |
+| `SKILL.md` | The workflow: setup check → inventory → interview → collect → package → hand over |
+| `references/` | The step-by-step instructions Claude loads at each stage |
+| `scripts/package_plugin.py` | Packs your skills, unchanged, into a plugin zip for the Team account |
 
 ## Want help rolling Claude out to your team?
 

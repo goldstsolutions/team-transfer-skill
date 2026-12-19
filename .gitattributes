@@ -1,0 +1,5 @@
+# Keep GitHub's "Download ZIP" to just the skill, so it uploads straight into Claude.
+README.md export-ignore
+LICENSE export-ignore
+team-transfer.skill export-ignore
+.gitattributes export-ignore
