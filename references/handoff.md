@@ -41,9 +41,15 @@ OK. If something can't be done here, tell me and move on.
    When we've been through them all, list which are connected and which aren't, and
    which skills won't work until the missing ones are connected.
 
-2. My skills. Give me skills/[plugin-name].zip as a download, then tell me to go to
-   Plugins in the left sidebar, Add, Upload plugin, and drop it in. When I say done, check these
-   skills show up: [skill names].
+2. My skills: [skill names].
+   [5 or fewer skills:] Make each skill in skills/[plugin-name].zip into its own .skill
+   file (its folder, zipped, unchanged) and send them to me as files, so I can click
+   Save skill on each card. If the cards don't show a Save skill button, do the plugin
+   upload below instead.
+   [More than 5 skills, or no Save skill button:] Give me skills/[plugin-name].zip as a
+   download, then tell me to go to Plugins in the left sidebar, Add, Upload plugin, and
+   drop it in.
+   When I say done, check these skills show up: [skill names].
 
 3. Team skills. Don't install skills/team-skills-for-review.zip. My consultant will
    review it first. Just confirm it's there and list the skills in it.
