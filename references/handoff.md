@@ -55,12 +55,17 @@ OK. If something can't be done here, tell me and move on.
    review it first. Just confirm it's there and list the skills in it.
 
 4. Scheduled tasks. From scheduled-tasks/tasks.json (a task that was off is created off):
-   - "cowork" and "cloud": recreate each with the same name, instructions word for
-     word, frequency, approval mode and model. If you can't create them from here,
-     show me each one to add under Scheduled, Set up manually.
-   - "cowork" and "this-computer": these need a folder on my computer. Show me each
-     one's name, frequency, instructions and folder so I can set it up in the Claude
-     desktop app with that folder.
+   Create these yourself; don't hand them to me to set up. Your scheduling tool may
+   need loading first: search your tools for one that creates scheduled tasks before
+   you decide you can't. Show me the list, wait for my OK, then create them all.
+   - "cowork" and "cloud": create each with the same name, instructions word for
+     word, frequency, approval mode and model.
+   - "cowork" and "this-computer": these need a folder on my computer. If your
+     scheduling tool can use my computer and its folders, create each one with that
+     folder (ask me to connect the folder if it isn't). Otherwise show me each one's
+     name, frequency, instructions and folder to set up in the Claude desktop app.
+   Only if no scheduling tool turns up at all, show me each one to add under
+   Scheduled, Set up manually.
    - "claude-code": these live at claude.ai/code/routines. Show me each one's name,
      instructions, trigger, repositories and model, then tell me to open that page,
      choose New task, then Create with Claude, and paste it in.
