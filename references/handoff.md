@@ -18,10 +18,10 @@ OK. If something can't be done here, tell me and move on.
    [each app in connectors.md marked "needed", "needed but not connected" or "added by
    you", one line each: name, what uses it]
    [If any marked "not used":] These were connected too, but nothing here uses
-   them: [names]. Ask me if I want them; skip any I don't.
-   Don't send me to the Plugins page. Bring up the Connect cards for me: search the
-   connector directory for these apps and show me their cards in this chat, all in one
-   go, the ones my skills need first. I'll click Connect on each and sign in. Wait for
+   them: [names]. Include them, marked optional; I'll skip the ones I don't want.
+   Don't send me to the Plugins page, and don't ask me anything first. In your first
+   reply, search the connector directory for every app above and show all their
+   Connect cards at once, the ones my skills need first and the optional ones last. I'll click Connect on each and sign in. Wait for
    me to say done, then check you can see each app's tools in this chat. For any that
    didn't connect, show its card again. Only if you can't show a card for an app (it's
    not in the directory, or you have no tool for cards), tell me the steps instead:
