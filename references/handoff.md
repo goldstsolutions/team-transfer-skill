@@ -18,10 +18,13 @@ OK. If something can't be done here, tell me and move on.
    [each needed app in connectors.md, one line each: name, the skills and tasks that use it]
    [If any not used by a skill or task:] These were connected too, but nothing here uses
    them: [names]. Ask me if I want them; skip any I don't.
-   Take them one at a time, starting with the ones my skills need. For each: tell me to open Plugins in the left sidebar,
-   search for it, open it, click Connect and sign in. Wait for me to say done, then check you can see its
-   tools in this chat. If you can't, tell me what to try, and move on to the next one
-   if it still won't connect.
+   Don't send me to the Plugins page. Bring up the Connect cards for me: search the
+   connector directory for these apps and show me their cards in this chat, all in one
+   go, the ones my skills need first. I'll click Connect on each and sign in. Wait for
+   me to say done, then check you can see each app's tools in this chat. For any that
+   didn't connect, show its card again. Only if you can't show a card for an app (it's
+   not in the directory, or you have no tool for cards), tell me the steps instead:
+   Plugins in the left sidebar, search for it, Connect, sign in.
    [If any custom connectors:]
    These were added by address: [name, sign-in type, address or "address not read"].
    [Owner:] Add each one before connecting it: Plugins, Add, Add custom connector.
@@ -96,7 +99,7 @@ Then send one closing message, in this order: the zip as a download, the paste-i
 >
 > **In your Team account**
 > 4. **Start a new chat**, upload team-transfer.zip, paste the line above, and follow along.
-> 5. **Connect each app** your skills need when it walks you through them: [needed app names].
+> 5. **Connect your apps**: click Connect on each app card it shows you and sign in: [needed app names].
 > 6. **Set up by hand**: [plugins, computer-only tasks, projects from by-hand.md].
 > 7. **Test it**: run one of your skills, run one scheduled task now, open one artifact.
 >
