@@ -67,7 +67,7 @@ Same email:
 > Keep all of them, or tell me the numbers to leave out.
 > [If any Claude Sheets: "Your Claude Sheets ([names]) don't move either. Open each one and download it before you switch; I'll add this to your checklist. Your Claude Docs do move, but without their comments or version history."]
 
-None that won't move: skip this part, and say in Part 6 that all [n] artifacts move on their own.
+None that won't move: skip this part, and say at the start of the next message that all [n] artifacts move on their own.
 
 Different email, or none listed:
 > **Your artifacts.** [If listed: numbered list. "Keep all of them, or tell me the numbers to leave out."] [If not listed: "I can't see your artifacts from here. For each one you want, open it, use its chat button, ask 'export this as an HTML file', download it, then upload them all here. Or reply 'skip'."]
@@ -82,20 +82,32 @@ Different email:
 > [the lines]
 > Cross out anything you'd rather not move.
 
-## Part 6: connectors and projects
+## Part 6: apps
 
 Use the apps list from the inventory. Count only skills and tasks the user kept in Parts 2 and 3. Tell the user; don't ask which apps to bring.
 
-> **Last one.** These need you, not me:
+> **Your apps.** These need you, not me:
 > - **Apps your skills and tasks need.** Connections don't move, so you'll connect these again in the Team account. Your skills won't work until you do:
 >   [one line each: app: the kept skills and tasks that use it]
 > - [Any "needed but not connected": "These skills use apps that aren't connected right now: [app: skills]. Connect them in the Team account too, or those skills won't work."]
 > - [Any not used by a kept skill or task: "Also connected, but none of your skills or tasks use them: [apps]. Connect them again only if you use them in chat."]
 > - [Not owner: "Your Team owner has to allow each app for the team first. The setup prompt tells you what to send them."]
 > - [Any custom connector: "[names] were added by address, so they need adding again. [Owner: "You'll add them in the Team account; the prompt walks you through it."] [Not owner: "Only a Team owner can add these, so the prompt tells you what to send them."]"]
-> - [Different email: "Projects to copy by hand (instructions and files): [names]. Chats can't be moved. Copy any you still need, like key answers or drafts, before you cancel this plan."]
-> - [Same email, any flagged projects: "These projects may not move in full: [names, and why]. Copy their instructions and files by hand to be safe."]
+> I'll put these in your checklist. Any other apps you use?
+
+## Part 7: projects
+
+Different email:
+> **Last one: your projects.** These can't move to an account with a different email, so you'll set them up again by hand (instructions and files):
+> [numbered list of project names]
+> Chats can't be moved either. Copy any you still need, like key answers or drafts, before you cancel this plan.
+> I'll put these in your checklist. Any to leave off?
+
+Same email, any flagged projects:
+> **Last one: your projects.** Most move on their own. These may not move in full: [names, and why]. Copy their instructions and files by hand to be safe.
 > I'll put these in your checklist. Anything to add?
+
+Same email, nothing flagged: skip this part.
 
 ## Package name
 
