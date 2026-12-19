@@ -1,6 +1,10 @@
 # Interview
 
-Loaded at Step 3. One part per message, in this order. Wait for each answer before the next. Skip a part with nothing to ask. Use the user's own names for things. No answer at all on a list of tasks or artifacts: keep everything in it. Skills are different: see Part 2.
+Loaded at Step 3. One part per message, in this order. Wait for each answer before the next. Skip a part with nothing to ask. Use the user's own names for things.
+
+**Never ask a follow-up question.** Read each answer with the defaults below, go straight to the next part, and start that message with one short line saying what you went with ("Packing 4 skills just for you: [names]. Say 'change' anytime."). The user can correct it whenever they like; don't wait for a yes.
+
+No answer at all on a list of tasks or artifacts: keep everything in it. Skills are different: see Part 2.
 
 ## What the account move carries
 
@@ -48,15 +52,11 @@ Assume the Team account isn't set up yet.
 > - **Leave it**: I won't pack it.
 > For example: "1, 3 just me; 2 team; 4 leave."
 
-Pack only the skills the user named as "just for you" or "for the whole team". Never pack a skill they didn't mention. If the answer leaves some out (for example "1-7 just me" with 40 listed), ask once:
-> You didn't say what to do with [8-40]. Should I leave them out? (Reply with any you want to pack.)
-
-No reply on that: leave them out.
-
-A skill given two answers (such as "3 just me and team"), or a reply that picks nothing (such as "ok, next"): ask once which they mean. Don't guess.
-
-Before going on, confirm the count back and wait for the answer:
-> Got it: [n] skills just for you ([names]), [n] for the team ([names]). I'll leave out the other [n]. Right? Reply to change any.
+Defaults, with no follow-up question:
+- A skill the user names without saying who it's for (such as "just the last four"): **just for you**.
+- A skill given two answers: just for you.
+- A skill the user doesn't mention: **leave it**. Never pack every skill by default.
+- A reply that picks nothing (such as "ok, next"): pack no skills, and say so in the next message's first line.
 
 ## Part 3: scheduled tasks
 
@@ -70,8 +70,7 @@ Before going on, confirm the count back and wait for the answer:
 
 A task whose instructions the user doesn't paste goes in by-hand.md, not tasks.json. Never create a task with missing instructions.
 
-An unclear reply (just numbers, with no "leave out" or "keep"): ask once which they mean. Then confirm back and wait:
-> Got it: keeping [n] tasks ([names]), leaving out [n] ([names]). Right?
+Just numbers with no "keep" or "leave out": read them as the ones to leave out, since that's what was asked.
 
 ## Part 4: artifacts
 
@@ -82,7 +81,7 @@ Same email:
 > Reply "keep all", or the numbers to **leave out**.
 > [If any Claude Sheets: "Your Claude Sheets ([names]) don't move either. Open each one and download it before you switch; I'll add this to your checklist. Your Claude Docs do move, but without their comments or version history."]
 
-For either list: an unclear reply gets one question, then confirm back and wait: "Got it: keeping [n] ([names]), leaving out [n]. Right?"
+For either list, just numbers with no "keep" or "leave out": read them as the ones to leave out.
 
 None that won't move: skip this part, and say at the start of the next message that all [n] artifacts move on their own.
 
