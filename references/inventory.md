@@ -30,7 +30,19 @@ Take the sort from what the listing or a read of each artifact reports about its
 
 ## Connectors
 
-List each connected app or service. For each, note which skills, tasks or artifacts use it. A custom connector (one the user added by address, not from the directory): note its name, its address if the listing shows it, and its sign-in type (sign-in, no sign-in, or a key).
+Work out which apps each skill and scheduled task needs. Don't ask the user; read them:
+
+- **Skills:** read each skill's SKILL.md and the files in its folder. Note every app it uses: tool names (such as `mcp__Slack__…` or `slack_send_message`), and apps it names for a step ("save a Gmail draft", "read the Fathom transcript", "post in Slack").
+- **Scheduled tasks:** read each one's instructions the same way, and note any connectors the listing gives.
+- **Artifacts** that connect to an app: note it the same way.
+
+Then list each connected app or service, with the skills, tasks and artifacts that need it. Mark each one:
+
+- **Needed:** at least one skill, task or artifact uses it.
+- **Not used by a skill or task:** connected, but nothing found uses it. The user may still use it in chat.
+- **Needed but not connected:** a skill or task uses an app that isn't connected now. List it too.
+
+A custom connector (one the user added by address, not from the directory): note its name, its address if the listing shows it, and its sign-in type (sign-in, no sign-in, or a key).
 
 ## Memory and instructions
 

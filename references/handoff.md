@@ -14,9 +14,11 @@ Rules: copy everything exactly as it is in the zip. Don't edit any skill, task
 instructions or artifact. Before you create anything, show me the list and wait for my
 OK. If something can't be done here, tell me and move on.
 
-1. Connect my apps first. These were all connected in my old account:
-   [every app in connectors.md, one line each: name, what uses it if anything]
-   Take them one at a time. For each: tell me to open Plugins in the left sidebar,
+1. Connect my apps first. My skills and tasks need these:
+   [each needed app in connectors.md, one line each: name, the skills and tasks that use it]
+   [If any not used by a skill or task:] These were connected too, but nothing here uses
+   them: [names]. Ask me if I want them; skip any I don't.
+   Take them one at a time, starting with the ones my skills need. For each: tell me to open Plugins in the left sidebar,
    search for it, open it, click Connect and sign in. Wait for me to say done, then check you can see its
    tools in this chat. If you can't, tell me what to try, and move on to the next one
    if it still won't connect.
@@ -31,7 +33,10 @@ OK. If something can't be done here, tell me and move on.
    Plugins, Your plugins, Show all, Connectors filter, the three dots next to it. Copy the
    address and close without saving. One that signs in with a key needs that key
    again, from the app it connects to.
-   When we've been through them all, list which are connected and which aren't.
+   [Not owner:] If an app isn't offered here, my owner has to allow it for the team
+   first. Add it to the note for my owner.
+   When we've been through them all, list which are connected and which aren't, and
+   which skills won't work until the missing ones are connected.
 
 2. My skills. Give me skills/[plugin-name].zip as a download, then tell me to go to
    Plugins in the left sidebar, Add, Upload plugin, and drop it in. When I say done, check these
@@ -91,7 +96,7 @@ Then send one closing message, in this order: the zip as a download, the paste-i
 >
 > **In your Team account**
 > 4. **Start a new chat**, upload team-transfer.zip, paste the line above, and follow along.
-> 5. **Connect each app** when it walks you through them: [app names].
+> 5. **Connect each app** your skills need when it walks you through them: [needed app names].
 > 6. **Set up by hand**: [plugins, computer-only tasks, projects from by-hand.md].
 > 7. **Test it**: run one of your skills, run one scheduled task now, open one artifact.
 >

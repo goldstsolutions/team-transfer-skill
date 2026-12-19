@@ -84,12 +84,18 @@ Different email:
 
 ## Part 6: connectors and projects
 
+Use the apps list from the inventory. Count only skills and tasks the user kept in Parts 2 and 3. Tell the user; don't ask which apps to bring.
+
 > **Last one.** These need you, not me:
-> - Apps to connect again in the Team account: [every connector, with what uses each]
+> - **Apps your skills and tasks need.** Connections don't move, so you'll connect these again in the Team account. Your skills won't work until you do:
+>   [one line each: app: the kept skills and tasks that use it]
+> - [Any "needed but not connected": "These skills use apps that aren't connected right now: [app: skills]. Connect them in the Team account too, or those skills won't work."]
+> - [Any not used by a kept skill or task: "Also connected, but none of your skills or tasks use them: [apps]. Connect them again only if you use them in chat."]
+> - [Not owner: "Your Team owner has to allow each app for the team first. The setup prompt tells you what to send them."]
 > - [Any custom connector: "[names] were added by address, so they need adding again. [Owner: "You'll add them in the Team account; the prompt walks you through it."] [Not owner: "Only a Team owner can add these, so the prompt tells you what to send them."]"]
 > - [Different email: "Projects to copy by hand (instructions and files): [names]. Chats can't be moved. Copy any you still need, like key answers or drafts, before you cancel this plan."]
 > - [Same email, any flagged projects: "These projects may not move in full: [names, and why]. Copy their instructions and files by hand to be safe."]
-> I'll put this list in your checklist. Anything to add?
+> I'll put these in your checklist. Anything to add?
 
 ## Package name
 

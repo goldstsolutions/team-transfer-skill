@@ -11,7 +11,8 @@ team-transfer/
 ├── artifacts/<title>.html        the full page of each artifact to pack: same email, the kept ones
 │                                 that won't move; different email, every kept one
 ├── memory.md                     different email, or same email and the user wants a backup
-├── connectors.md                 every connected app, one line each: name, what uses it; a custom
+├── connectors.md                 every app from the inventory, one line each: name, the kept skills
+│                                 and tasks that need it (or "not used by a skill or task"); a custom
 │                                 one also gives its address (if read) and sign-in type
 └── by-hand.md                    projects, plugins and computer-only tasks the user sets up by hand
 ```
