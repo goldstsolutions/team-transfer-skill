@@ -2,7 +2,7 @@
 
 Loaded at Step 3. One part per message, in this order. Wait for each answer before the next. Skip a part with nothing to ask. Use the user's own names for things.
 
-**Never ask a follow-up question.** Read each answer with the defaults below, go straight to the next part, and start that message with one short line saying what you went with ("Packing 4 skills just for you: [names]. Say 'change' anytime."). The user can correct it whenever they like; don't wait for a yes.
+**Never ask a follow-up question, and don't recap answers.** Read each answer with the defaults below and go straight to the next part. No "Got it…" lines and no confirmations; the closing message's counts are the only summary. If the user asks to change something, change it.
 
 No answer at all on a list of tasks or artifacts: keep everything in it. Skills are different: see Part 2.
 
@@ -56,7 +56,7 @@ Defaults, with no follow-up question:
 - A skill the user names without saying who it's for (such as "just the last four"): **just for you**.
 - A skill given two answers: just for you.
 - A skill the user doesn't mention: **leave it**. Never pack every skill by default.
-- A reply that picks nothing (such as "ok, next"): pack no skills, and say so in the next message's first line.
+- A reply that picks nothing (such as "ok, next"): pack no skills.
 
 ## Part 3: scheduled tasks
 
