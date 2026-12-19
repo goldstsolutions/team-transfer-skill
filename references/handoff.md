@@ -59,7 +59,9 @@ OK. If something can't be done here, tell me and move on.
    [Not owner:] Give it to me as a download, with a short note to send my Team owner
    asking them to upload it in Organization settings, Library, Plugins.
 
-4. Scheduled tasks. From scheduled-tasks/tasks.json (a task that was off is created off):
+4. Scheduled tasks. From scheduled-tasks/tasks.json. Create every task turned OFF, even
+   ones that were on, so they don't run twice while my old account still runs them.
+   Tell me which ones were on before, so I can turn them on later:
    Create these yourself; don't hand them to me to set up. Your scheduling tool may
    need loading first: search your tools for one that creates scheduled tasks before
    you decide you can't. Show me the list, wait for my OK, then create them all.
@@ -79,7 +81,10 @@ OK. If something can't be done here, tell me and move on.
 5. Artifacts. Publish each file in artifacts/ as an artifact in this account, keeping its
    title.
 
-6. Memory. Save each line of memory.md to your memory of me.
+6. Memory.
+   [Different email:] Save each line of memory.md to your memory of me.
+   [Same email:] memory.md is only a backup; my memory comes over with the account move.
+   Don't save it now. Just tell me it's there.
 
 7. Then give me a short list of what's set up here, any app that still isn't
    connected, and what's still mine to do from by-hand.md.
@@ -118,11 +123,13 @@ Then send one closing message, in this order: the zip as a download, the paste-i
 > 4. **Start a new chat**, upload team-transfer.zip, paste the line above, and follow along.
 > 5. **Connect your apps**: click Connect on each app card it shows you and sign in: [needed app names].
 > 6. **Set up by hand**: [plugins, computer-only tasks, projects from by-hand.md].
-> 7. **Test it**: run one of your skills, run one scheduled task now, open one artifact.
+> 7. **Test it**: run one of your skills, open one scheduled task and check its instructions, open one artifact. Don't run a task now: your old account still runs it.
 >
 > **Last, once it all works**
 > 8. [Same email] In the Team account, go to Settings, Account, Close your personal account (if you pay through Apple, look for Move to [your team]). Choose Bring what you can, check the last screen for what will and won't move, then click Move now. Use the web or desktop app; the phone app can't start the move. You'll be signed out everywhere; sign back in with the same email. Your chats, projects, Claude Docs and memory move over, and this account closes for good. This can't be undone, and you can't export from this account afterwards. If the move fails, try again or contact Anthropic support; don't choose Start fresh.
 >    [Different email] Your chats and projects can't move to an account with a different email. Copy the projects and any chats you need by hand first, then cancel this plan when you're ready.
-> 9. [Paid through Apple] Cancel this plan in your Apple ID settings. Apple keeps charging otherwise.
+> 9. **Turn your scheduled tasks on** in the Team account ([names of tasks that were on]). Do this only after the step above, so they don't run twice.
+>    [Same email, memory backup packed] If your memory didn't come over, upload team-transfer.zip in a new chat and ask Claude to save the lines in memory.md.
+> 10. [Paid through Apple] Cancel this plan in your Apple ID settings. Apple keeps charging otherwise.
 >
 > Your team skills ([names]) are packed but not installed. [Owner: "Upload team-skills.zip in Organization settings, Library, Plugins, so the whole team gets them."] [Not owner: "Send team-skills.zip to your Team owner to upload in Organization settings."]

@@ -60,7 +60,7 @@ Before going on, confirm the count back and wait for the answer:
 
 ## Part 3: scheduled tasks
 
-> **Your scheduled tasks.** These don't move on their own, so I'll pack them to be set up again:
+> **Your scheduled tasks.** These don't move on their own, so I'll pack them to be set up again. They'll start turned off in the Team account so they don't run twice; you turn them on after the switch:
 >
 > In the Claude app: [numbered list: name, how often, on or off; mark "(needs your computer on)" for any with a folder]
 > In Claude Code: [numbered list: name, trigger, on or off]
