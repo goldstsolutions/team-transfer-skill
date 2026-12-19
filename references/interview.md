@@ -1,6 +1,6 @@
 # Interview
 
-Loaded at Step 3. One part per message, in this order. Wait for each answer before the next. Skip a part with nothing to ask. Use the user's own names for things. No answer on a list: keep everything in it.
+Loaded at Step 3. One part per message, in this order. Wait for each answer before the next. Skip a part with nothing to ask. Use the user's own names for things. No answer at all on a list of tasks or artifacts: keep everything in it. Skills are different: see Part 2.
 
 ## What the account move carries
 
@@ -47,6 +47,14 @@ Assume the Team account isn't set up yet.
 > - **For the whole team**: I'll pack it separately for your consultant to review and clean up before it's shared with everyone.
 > - **Leave it**: I won't pack it.
 > For example: "1, 3 just me; 2 team; 4 leave."
+
+Pack only the skills the user named as "just for you" or "for the whole team". Never pack a skill they didn't mention. If the answer leaves some out (for example "1-7 just me" with 40 listed), ask once:
+> You didn't say what to do with [8-40]. Should I leave them out? (Reply with any you want to pack.)
+
+No reply on that: leave them out.
+
+Before going on, confirm the count back:
+> Got it: [n] skills just for you ([names]), [n] for the team ([names]). I'll leave out the other [n].
 
 ## Part 3: scheduled tasks
 

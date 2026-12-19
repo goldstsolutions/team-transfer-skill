@@ -15,7 +15,7 @@ Runs in the **personal** account. If the user says they're in the Team account, 
 2. **Inventory.** Read [references/inventory.md](references/inventory.md) and list what's in the account. Read only; sort nothing into "personal" or "team" yet.
 3. **Interview.** Read [references/interview.md](references/interview.md). Send its parts one message at a time, in order, and wait for each answer before the next. Skip a part with nothing in it. An unclear answer gets one follow-up question.
 4. **Collect.** Read [references/collect.md](references/collect.md) and write only what the user chose and the account move won't carry, in the layout it gives. A file that looks like it holds a password, API key or token: name it to the user and ask whether to include it before going on.
-5. **Package skills.** For the skills the user called theirs, run `python3 scripts/package_plugin.py <plugin-name> <out.zip> <skill-folder>...`. For the skills the user called team skills, run it again with the plugin name `team-skills-for-review`. Fix every FAIL and re-run. Skip a run with no skills in it.
+5. **Package skills.** Pass only the skill folders the user chose in Part 2, never every installed skill; check the count matches what you confirmed back to them. For the skills the user called theirs, run `python3 scripts/package_plugin.py <plugin-name> <out.zip> <skill-folder>...`. For the skills the user called team skills, run it again with the plugin name `team-skills-for-review`. Fix every FAIL and re-run. Skip a run with no skills in it.
 6. **Bundle and hand over.** Follow [references/handoff.md](references/handoff.md): one zip, and one closing message with the paste-in line and the checklist.
 
 ## Hard rules
